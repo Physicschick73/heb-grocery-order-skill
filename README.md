@@ -31,10 +31,8 @@ Grok reads incomplete reminders, matches them to H‑E‑B (preferring **Buy it 
 ## Install
 
 ```bash
-git clone https://github.com/OWNER/heb-grocery-order-skill.git ~/.grok/skills/heb-grocery-order
+git clone https://github.com/Physicschick73/heb-grocery-order-skill.git ~/.grok/skills/heb-grocery-order
 ```
-
-Replace `OWNER` with this repo’s GitHub owner after publish.
 
 Or copy the folder:
 
