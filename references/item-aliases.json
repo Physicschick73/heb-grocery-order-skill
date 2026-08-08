@@ -1,0 +1,8 @@
+{
+  "_comment": "Example mappings only. Replace with your household's reminder text → HEB search terms. Keys match Apple Reminder names (case-insensitive in the skill).",
+  "Milk": "whole milk gallon",
+  "Eggs": "large eggs dozen",
+  "Sourdough bread": "sourdough bread loaf",
+  "Heavy cream": "heavy whipping cream",
+  "Tissues": "facial tissues box"
+}

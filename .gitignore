@@ -1,0 +1,11 @@
+.DS_Store
+*.log
+.env
+.env.*
+**/mcp_credentials*
+**/config.local.*
+**/secrets*
+**/*cookies*
+**/*profile_id*
+.idea/
+.vscode/
